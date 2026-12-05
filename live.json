@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "packs": [
+  {
+   "key": "base_a",
+   "server": "islands",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a00",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261205-154616/base_a.zip",
+   "sha1": "4616a3a6b8e3413cb0f1be0185ccd35e07a63841",
+   "required": true
+  },
+  {
+   "key": "base",
+   "server": "islands",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261205-154616/resource-pack.zip",
+   "sha1": "cfcc138ed1e34baa25be3ad1b1139b428d1185b2",
+   "required": true
+  },
+  {
+   "key": "armor",
+   "server": "islands",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a04",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261203-042743/armor.zip",
+   "sha1": "8d712055b0645a4f561b5f8c3f00c364c61926f8",
+   "required": true
+  },
+  {
+   "key": "vehicles",
+   "server": "islands",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a05",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261201-064043/vehicle-skins.zip",
+   "sha1": "863012f49c95ed9c4ded67148bdecf2f92e22816",
+   "required": false
+  },
+  {
+   "key": "vehicles_lite",
+   "server": "islands",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a06",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261201-064043/vehicle-skins-lite.zip",
+   "sha1": "aaa9a2ad8ce1452c276c72ce7426ebd4ef8cce9b",
+   "required": false
+  },
+  {
+   "key": "skins",
+   "server": "islands",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a02",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261205-060721/gun-skins.zip",
+   "sha1": "8dd451788d7ab182be9b5c0e301829e832585fce",
+   "required": false
+  },
+  {
+   "key": "skins_lite",
+   "server": "islands",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a07",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261205-060721/gun-skins-lite.zip",
+   "sha1": "c6b85dd69843107c868592e6b8d8f853fbd4122e",
+   "required": false
+  },
+  {
+   "key": "audio",
+   "server": "islands",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a03",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261201-064043/advanced-audio.zip",
+   "sha1": "a37c8db1bd3c358c2d9dc28250c06a1adf6f57da",
+   "required": false
+  }
+ ]
+}
