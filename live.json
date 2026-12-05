@@ -64,6 +64,22 @@
    "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261201-064043/advanced-audio.zip",
    "sha1": "a37c8db1bd3c358c2d9dc28250c06a1adf6f57da",
    "required": false
+  },
+  {
+   "key": "goose_base",
+   "server": "hub",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a21",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/royale-packs-20261203-lmem1/goose_games_c2b94c87.zip",
+   "sha1": "c2b94c8763c1e83c77e1e34cd86469b77ebd33e9",
+   "required": false
+  },
+  {
+   "key": "goose_skins",
+   "server": "hub",
+   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a22",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/royale-packs-20261203-lmem1/goose_games_skins_719d03b0.zip",
+   "sha1": "719d03b093367003bddcc5eaa25f8191cf7a22f9",
+   "required": false
   }
  ]
 }
