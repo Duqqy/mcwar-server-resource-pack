@@ -5,15 +5,15 @@
    "key": "base_a",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a00",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261208-203139/base_a.zip",
-   "sha1": "954e4942304fa2b9e4ca2bc63b4219bcbfc30547",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261208-211640/base_a.zip",
+   "sha1": "bb6019be9b28d6b7d23f93b78a08a1909820de8e",
    "required": true
   },
   {
    "key": "base",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261208-203139/resource-pack.zip",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261208-211640/resource-pack.zip",
    "sha1": "768e5efa90a207f57ea6fde60ef6f7fa98cd243a",
    "required": true
   },
@@ -21,8 +21,8 @@
    "key": "armor",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a04",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261207-014101/armor.zip",
-   "sha1": "b4be3154aeb0e867d71ec481661db0a32b7f03c8",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261208-211640/armor.zip",
+   "sha1": "8a879777242f023d4a87364c1f5d6bc5429bbab4",
    "required": true
   },
   {
