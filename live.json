@@ -13,8 +13,8 @@
    "key": "base",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-215127/resource-pack.zip",
-   "sha1": "63b6f8bc8aa77d2c4d4a1d34573ef48a0831cb00",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-233304/resource-pack.zip",
+   "sha1": "eb48f9230f7c1c3050bffd3045974f92a6e71fdf",
    "required": true
   },
   {
@@ -45,16 +45,16 @@
    "key": "skins",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a02",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-174903-dual264/gun-skins.zip",
-   "sha1": "35d7f658e14cffb61d883c283af31ebd34618a5a",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-233304/gun-skins.zip",
+   "sha1": "02f63b522e9dfb3ff6cceff3c112d3c5d8843bae",
    "required": false
   },
   {
    "key": "skins_lite",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a07",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-174903-dual264/gun-skins-lite.zip",
-   "sha1": "8a872a395d4b19a1bd5807fef0afe152dacf3993",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-233304/gun-skins-lite.zip",
+   "sha1": "f697d1bd0a157b110a091d6593f96e46fd22b600",
    "required": false
   },
   {
@@ -69,16 +69,16 @@
    "key": "goose_base",
    "server": "hub",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a21",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-174903-dual264/goose_games_1269e5ca.zip",
-   "sha1": "1269e5cae1b213ed20d05f2036e880bd39a8cbbc",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-233304/goose_games_5bbd6255.zip",
+   "sha1": "5bbd6255a0c705a03cbe74c51f3b87a318e5d473",
    "required": false
   },
   {
    "key": "goose_skins",
    "server": "hub",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a22",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-174903-dual264/goose_games_skins_a2a463c1.zip",
-   "sha1": "a2a463c127307264086e40b692659e2d66c01b32",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-233304/goose_games_skins_7549450a.zip",
+   "sha1": "7549450a804b284cd69c6846692613083ae30ca3",
    "required": false
   }
  ],
