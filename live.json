@@ -85,17 +85,17 @@
  "shaders": [
   {
    "edition": "Full",
-   "version": "0.4.46",
-   "file": "Islands Shader Pack Full 0.4.46.zip",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/shaders-0.4.46/Islands.Shader.Pack.Full.0.4.46.zip",
-   "sha1": "cebf4046b25b4aaefb77945ffa64e6c25de519a2"
+   "version": "0.4.50",
+   "file": "Islands Shader Pack Full 0.4.50.zip",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/shaders-0.4.50/Islands.Shader.Pack.Full.0.4.50.zip",
+   "sha1": "b82850dea1707bf3d6e3622cfbc3470f46d3776b"
   },
   {
    "edition": "Performance",
-   "version": "0.4.46",
-   "file": "Islands Shader Pack Performance 0.4.46.zip",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/shaders-0.4.46/Islands.Shader.Pack.Performance.0.4.46.zip",
-   "sha1": "746067ef3b1795369cd2c7f7f4274569f8067c00"
+   "version": "0.4.50",
+   "file": "Islands Shader Pack Performance 0.4.50.zip",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/shaders-0.4.50/Islands.Shader.Pack.Performance.0.4.50.zip",
+   "sha1": "4192b3b07354f426a015cc280acdadf426dc1684"
   }
  ]
 }
