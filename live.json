@@ -80,14 +80,6 @@
    "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-233304/goose_games_skins_7549450a.zip",
    "sha1": "7549450a804b284cd69c6846692613083ae30ca3",
    "required": false
-  },
-  {
-   "key": "base_a",
-   "server": "goose",
-   "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a00",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-174903-dual264/base_a.zip",
-   "sha1": "d8e1e7f059cf589eb281034a2d7dafc4d97a7c5c",
-   "required": true
   }
  ],
  "shaders": [
