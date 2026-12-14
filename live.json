@@ -5,16 +5,16 @@
    "key": "base_a",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a00",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-185356-bottles/base_a.zip",
-   "sha1": "51d414a2ff91fd43af7b7c774ad5bd773750584f",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-185537-tables/base_a.zip",
+   "sha1": "1c23210f2f5a23686183f70cf707e25bb13181d2",
    "required": true
   },
   {
    "key": "base",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-183557-locker/resource-pack.zip",
-   "sha1": "c415e67cdb957bfad87f18b4b9294deea1f7b620",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-185537-tables/resource-pack.zip",
+   "sha1": "47dd16a978a5f70312871709e9d9daccf0064a5b",
    "required": true
   },
   {
