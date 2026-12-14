@@ -5,16 +5,16 @@
    "key": "base_a",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a00",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261213-055908-hubwaves/base_a.zip",
-   "sha1": "4bab18478ea912bdb9224be72f86cb619793531a",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-171040-supshock/base_a.zip",
+   "sha1": "f5cd9f1b0eb011916368507cacf91d94f680771f",
    "required": true
   },
   {
    "key": "base",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-002105-wshelp/resource-pack.zip",
-   "sha1": "923e38b4f7678fc976268a5a7f60c0e46686a80c",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-171040-supshock/resource-pack.zip",
+   "sha1": "6ca020de2ea8b4e6be2c851296915c2772e958cd",
    "required": true
   },
   {
@@ -45,16 +45,16 @@
    "key": "skins",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a02",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261213-152735-supfix/gun-skins.zip",
-   "sha1": "be20d6b03e5abeec79e3ac3fff61ab12e548b8a4",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-171040-supshock/gun-skins.zip",
+   "sha1": "124c46448673ec26d051c1eef4ae725319491e0a",
    "required": false
   },
   {
    "key": "skins_lite",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a07",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261213-152735-supfix/gun-skins-lite.zip",
-   "sha1": "b0cbc087020a4e81aef6737f8a2dde53b065955d",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261214-171040-supshock/gun-skins-lite.zip",
+   "sha1": "491e0f1a9906d0a7a3472b63f89202c5188acd39",
    "required": false
   },
   {
