@@ -5,16 +5,16 @@
    "key": "base_a",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a00",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261221-054059-shockradio/base_a.zip",
-   "sha1": "318a2da1821e3067ac00498c22b2e280cd73acc0",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261221-233231-restore6/base_a.zip",
+   "sha1": "583d51fe4571770e0026b1c215ef5012c56672a1",
    "required": true
   },
   {
    "key": "base",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261221-064220-rig53/resource-pack.zip",
-   "sha1": "7a5f5faebbe920ec53b92b779d89958b47774297",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261221-233231-restore6/resource-pack.zip",
+   "sha1": "addb2eb1f57fc151ace5a1ee694deadd7c55eb53",
    "required": true
   },
   {
