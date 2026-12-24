@@ -5,16 +5,16 @@
    "key": "base_a",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a00",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261222-000550-props214/base_a.zip",
-   "sha1": "40cad3599ad34c7d52e643dd397c4595689ece69",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/base_a.zip",
+   "sha1": "7eb5e6d0d89a502e4485d89cecda0c1dfe852b09",
    "required": true
   },
   {
    "key": "base",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261222-045442-joint2/resource-pack.zip",
-   "sha1": "8ba44effeb80cc11a6e1556f456f8985f8f1c6b1",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/resource-pack.zip",
+   "sha1": "c5c2573fafcf575cf710afbf67cd40b4b7597a8b",
    "required": true
   },
   {
@@ -29,32 +29,32 @@
    "key": "vehicles",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a05",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-174903-dual264/vehicle-skins.zip",
-   "sha1": "a588026e1522fba132a50c13e1ebce5ed19d220e",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/vehicle-skins.zip",
+   "sha1": "1d2f12fa4ed8f88f5b647dc19979d9424f52b056",
    "required": false
   },
   {
    "key": "vehicles_lite",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a06",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-174903-dual264/vehicle-skins-lite.zip",
-   "sha1": "0023d84282174815d2fa6e0cc152bed011dddddc",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/vehicle-skins-lite.zip",
+   "sha1": "f7f4c75f452ffcfeec7e16e739cfb85cc6907f15",
    "required": false
   },
   {
    "key": "skins",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a02",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261222-045442-joint2/gun-skins.zip",
-   "sha1": "51c2b1de470ccff0068c3acffe9d0f0789aa3bb2",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/gun-skins.zip",
+   "sha1": "1d365ea199b1a4bac12634a5846afab7b4e031b9",
    "required": false
   },
   {
    "key": "skins_lite",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a07",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261222-045442-joint2/gun-skins-lite.zip",
-   "sha1": "aeacaff5e2ff5f12deadbbd027234d7c4f7dbb4f",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/gun-skins-lite.zip",
+   "sha1": "87325b5138138d8bbfa3f7fcae0866a2e59e4422",
    "required": false
   },
   {
@@ -69,16 +69,16 @@
    "key": "goose_base",
    "server": "hub",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a21",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261219-144819-round1219b/goose_games_4a9ee2a9.zip",
-   "sha1": "4a9ee2a9f2bd06cf7cb9cff3186087700972d086",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/goose_games_6f87cf6c.zip",
+   "sha1": "6f87cf6c5b45c48d9e679c06327c146941763891",
    "required": false
   },
   {
    "key": "goose_skins",
    "server": "hub",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a22",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261219-144819-round1219b/goose_games_skins_ba6152a6.zip",
-   "sha1": "ba6152a66c03eaae0d682ec20e03f6537b5220c1",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/goose_games_skins_74749324.zip",
+   "sha1": "747493249f96e1ede65f3105d94b790dd5f0d107",
    "required": false
   }
  ],
