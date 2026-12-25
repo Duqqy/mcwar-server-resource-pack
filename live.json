@@ -13,8 +13,8 @@
    "key": "base",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261224-cand9/resource-pack.zip",
-   "sha1": "6d9fdd730f8469372b2a377ff84113d4e9277097",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261225-cand11/resource-pack.zip",
+   "sha1": "a10f9f962dfbda2a540e09917e25deb73adc1d5b",
    "required": true
   },
   {
@@ -45,16 +45,16 @@
    "key": "skins",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a02",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261224-cand7/gun-skins.zip",
-   "sha1": "372469c73a4b51d43897b7532e275996d33dd0e7",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261225-cand11/gun-skins.zip",
+   "sha1": "c805697b499364a48d3180a6ee244b855b29c13f",
    "required": false
   },
   {
    "key": "skins_lite",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a07",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261224-cand7/gun-skins-lite.zip",
-   "sha1": "cae669ef6eddcf8535d71e99ba4401964b9fd992",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261225-cand11/gun-skins-lite.zip",
+   "sha1": "1373e2352671a828db9d073fdba4df64f16c2c01",
    "required": false
   },
   {
