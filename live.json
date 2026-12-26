@@ -13,8 +13,8 @@
    "key": "base",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a01",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261225-cand13/resource-pack.zip",
-   "sha1": "02843e88eceac85ee2f87cbd36d3163c8153ee2b",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261225-cand14/resource-pack.zip",
+   "sha1": "5e94cc0efec075c00cdacd5727554d2e6e9c4335",
    "required": true
   },
   {
@@ -61,8 +61,8 @@
    "key": "audio",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a03",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261212-174903-dual264/advanced-audio.zip",
-   "sha1": "854ed36c042084e516115016bd4c6a80a35e2796",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261225-cand14/advanced-audio.zip",
+   "sha1": "934fdf23301df22dc2baf05bb5e50ead1e11748c",
    "required": false
   },
   {
