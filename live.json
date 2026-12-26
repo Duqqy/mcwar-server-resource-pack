@@ -29,16 +29,16 @@
    "key": "vehicles",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a05",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/vehicle-skins.zip",
-   "sha1": "1d2f12fa4ed8f88f5b647dc19979d9424f52b056",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261226-cand16/vehicle-skins.zip",
+   "sha1": "d8696f93497a152ef82f5aff4efee2c520ecab3e",
    "required": false
   },
   {
    "key": "vehicles_lite",
    "server": "islands",
    "id": "6f1b8a56-3f0e-4c1e-9a55-2d7c1b0e0a06",
-   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261223-cand5/vehicle-skins-lite.zip",
-   "sha1": "f7f4c75f452ffcfeec7e16e739cfb85cc6907f15",
+   "url": "https://github.com/Duqqy/mcwar-server-resource-pack/releases/download/packset-20261226-cand16/vehicle-skins-lite.zip",
+   "sha1": "11332f6ab9e958043e17cb303ed97e001f0ba7a3",
    "required": false
   },
   {
